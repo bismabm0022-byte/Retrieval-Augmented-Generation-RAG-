@@ -1,0 +1,27 @@
+# Python / Virtual Environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+
+# Byte-compilation / Environment variables
+*.env
+.env.*
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
+
+# ML Model Caches & Plots
+.cache/
+huggingface/
+sentence_transformers/
+chunk_distribution.png
+
+# Vector DB storage (if expanded later)
+chroma_db/
+faiss_index/
